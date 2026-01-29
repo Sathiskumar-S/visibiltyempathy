@@ -1,0 +1,35 @@
+{
+    "id": "city-crosswalk",
+    "environment": {
+        "skyColor": "#87CEEB",
+        "floorColor": "#333"
+    },
+    "objects": [
+        {
+            "id": "crosswalk-stripes",
+            "geometry": "primitive: plane; width: 4; height: 10",
+            "material": "color: white; shader: flat",
+            "position": "0 0.01 -5",
+            "rotation": "-90 0 0"
+        },
+        {
+            "id": "traffic-light",
+            "geometry": "primitive: box; width: 0.5; height: 3; depth: 0.5",
+            "material": "color: gray",
+            "position": "3 1.5 -8",
+            "interactive": true,
+            "components": {
+                "sound": "src: url(data:audio/wav;base64,UklGRjIAAABXQVZFZm10IBIAAAABAAEAQB8AAEAfAAABAAgAAABmYWN0BAAAAAAAAABkYXRhAAAAAA==); loop: true; volume: 0.5"
+            }
+        },
+        {
+            "id": "car",
+            "geometry": "primitive: box; width: 2; height: 1.5; depth: 4",
+            "material": "color: red",
+            "position": "-4 0.75 -10",
+            "components": {
+                "animation": "property: position; to: -4 0.75 10; dur: 5000; loop: true"
+            }
+        }
+    ]
+}

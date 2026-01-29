@@ -1,0 +1,31 @@
+{
+    "id": "classroom",
+    "environment": {
+        "skyColor": "#FFFDD0",
+        "floorColor": "#8B4513"
+    },
+    "objects": [
+        {
+            "id": "whiteboard",
+            "geometry": "primitive: plane; width: 4; height: 2",
+            "material": "color: white",
+            "position": "0 1.5 -4"
+        },
+        {
+            "id": "desk",
+            "geometry": "primitive: box; width: 1; height: 0.8; depth: 0.6",
+            "material": "color: #654321",
+            "position": "0 0.4 -2",
+            "interactive": true
+        },
+        {
+            "id": "teacher",
+            "geometry": "primitive: cylinder; height: 1.7; radius: 0.3",
+            "material": "color: blue",
+            "position": "2 0.85 -3.5",
+            "components": {
+                "sound": "src: url(data:audio/wav;base64,UklGRjIAAABXQVZFZm10IBIAAAABAAEAQB8AAEAfAAABAAgAAABmYWN0BAAAAAAAAABkYXRhAAAAAA==); autoplay: false"
+            }
+        }
+    ]
+}
